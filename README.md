@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pragya-pp08/DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/pragya-pp08/DSA/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pragya-pp08/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0509-fibonacci-number](https://github.com/pragya-pp08/DSA/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/pragya-pp08/DSA/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/pragya-pp08/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/pragya-pp08/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pragya-pp08/DSA/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/pragya-pp08/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0143-reorder-list](https://github.com/pragya-pp08/DSA/tree/master/0143-reorder-list) |
+| [0509-fibonacci-number](https://github.com/pragya-pp08/DSA/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
 | ------- |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/pragya-pp08/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/pragya-pp08/DSA/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/pragya-pp08/DSA/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/pragya-pp08/DSA/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/pragya-pp08/DSA/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/pragya-pp08/DSA/tree/master/0907-sum-of-subarray-minimums) |
 ## Game Theory
@@ -345,4 +348,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/pragya-pp08/DSA/tree/master/0078-subsets) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/pragya-pp08/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
