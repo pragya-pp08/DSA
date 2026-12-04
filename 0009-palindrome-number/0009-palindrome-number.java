@@ -1,17 +1,16 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        int temp=x;
-        int rev=0;
-        while(temp>0){
-            int rem=temp%10;
-            rev=rev*10+rem;
-            temp=temp/10;
-        }
-        if(rev==x){
+      String s=String.valueOf(x);
+      return fun(s,s.length()-1,0);  
+    }
+    public boolean fun(String s,int high,int low){
+        int len=high-low+1;
+        if(len==0||len==1){
             return true;
         }
-        else{
+        if(s.charAt(high)!=s.charAt(low)){
             return false;
         }
+        return fun(s,high-1,low+1);
     }
 }
